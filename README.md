@@ -38,7 +38,7 @@
 
 **IT Support & Security**
 - Troubleshooting and system monitoring/logging
-- Account security, Motivation and least-privilege access
+- Account security, MFA and least-privilege access
 - AI automation tools and workflows
 
 ---
