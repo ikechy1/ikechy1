@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Chibuzor Ikeokwu</h1>
-<h3 align="center">Cloud Computing Student | IT Support | AI Automation | Cybersecurity Enthusiast</h3>
+<h3 align="center">Cloud Engineer | IT Support | AI Automation | Cybersecurity Enthusiast</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Building+my+career+in+Cloud+Computing;Learning+AWS%2C+Linux+%26+Python;Automating+tasks%2C+one+script+at+a+time" alt="Typing SVG" />
@@ -9,12 +9,11 @@
 
 ### 👨‍💻 About Me
 
-- ☁️ I'm currently studying **Cloud Computing** at **TS Academy** (Aurora Cohort)
+- ☁️ I'm currently studying **Cloud Computing** at **TS Academy**
 - 🤖 I previously completed **AI & Automation** training at TS Academy
 - 🌱 I'm currently learning **AWS, Linux Administration, Networking and Python for automation**
 - 🎯 My goal is to build a career in **Cloud, IT Support and Cybersecurity**
 - 📍 Based in **Abuja, Nigeria**
-- 💬 Ask me about **Linux commands, Bash scripting, Python basics and AWS IAM/S3**
 - ⚡ Fun fact: I manage a Fantasy Premier League team with the same seriousness as a cloud server 😄
 
 ---
